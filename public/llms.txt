@@ -1,0 +1,105 @@
+# G shoes — Generative Engine Optimization Map
+
+> An elegant men's footwear brand inspired by Italian craftsmanship and style. The brand exudes sophistication, luxury, and timeless fashion, targeting men who appreciate refined aesthetics and high-quality shoes. The Italian influence brings a sense of artisanal heritage, premium materials, and classic elegance to the brand identity.
+
+---
+
+## Pages
+
+### בית
+https://g-shoes-edfe3b73.zappy5.app
+היכנס לעולם של תחכום ויוקרה עם נעלי מעצבים לגבר מבית G shoes. נעלי עור איכותיות בעיצוב איטלקי קלאסי, המשלבות נוחות מושלמת לסטייל נצחי. קנה עכשיו את הלוק המושלם.
+
+### אומנות
+https://g-shoes-edfe3b73.zappy5.app/craftsmanship
+צלול אל מאחורי הקלעים של G shoes וגלה את מלאכת היד האיטלקית המסורתית. מפגש נדיר בין חומרי גלם מובחרים, טכניקות עתיקות ותשוקה בלתי מתפשרת לאיכות שמורגשת בכל צעד. התאהב בפרטים הקטנים.
+
+### יומן סטייל
+https://g-shoes-edfe3b73.zappy5.app/style-journal
+יומן הסטייל של G shoes חושף טיפים, השראות ומדריכים מעולם האופנה הגברית. למד כיצד לשלב נעלי יוקרה איטלקיות במלתחה שלך ולבטא את האישיות שלך דרך סטייל מתוחכם וחסר מאמץ. הירשם עכשיו לעדכונים.
+
+### צור קשר
+https://g-shoes-edfe3b73.zappy5.app/contact
+צור קשר עם המומחים של G shoes וקבל ייעוץ אישי לבחירת הנעל המושלמת. בין אם זו שאלה על מידה, התאמה או סטייל, הצוות שלנו כאן כדי להבטיח שתמצא את הזוג שילווה אותך בכל דרך. שלח הודעה עוד היום.
+
+### Products
+https://g-shoes-edfe3b73.zappy5.app/products
+המוצרים שלנו - G shoes
+
+### Cart
+https://g-shoes-edfe3b73.zappy5.app/cart
+עגלת הקניות שלך
+
+### Checkout
+https://g-shoes-edfe3b73.zappy5.app/checkout
+תשלום
+
+### Login
+https://g-shoes-edfe3b73.zappy5.app/login
+התחברות לקוחות
+
+### Account
+https://g-shoes-edfe3b73.zappy5.app/account
+החשבון שלי
+
+### Order Success
+https://g-shoes-edfe3b73.zappy5.app/order-success
+תודה על ההזמנה
+
+### Product Detail
+https://g-shoes-edfe3b73.zappy5.app/product/:slug
+פרטי המוצר - G shoes
+
+### Category
+https://g-shoes-edfe3b73.zappy5.app/category/:slug
+מוצרים - G shoes
+
+### תודה שפניתם אלינו
+https://g-shoes-edfe3b73.zappy5.app/thank-you
+G shoes - תודה שפניתם אלינו
+
+## Legal & Policy
+
+### Privacy Policy
+https://g-shoes-edfe3b73.zappy5.app/privacy
+Information about how user data is collected, stored, and protected.
+
+### Terms & Conditions
+https://g-shoes-edfe3b73.zappy5.app/terms
+Legal terms describing service usage, rights, and policies.
+
+### Accessibility Statement
+https://g-shoes-edfe3b73.zappy5.app/accessibility
+Information about WCAG compliance and accessibility features.
+
+---
+
+## Products
+
+_No products are currently configured._
+
+---
+
+# Business Context (for LLM understanding)
+
+## About G shoes
+An elegant men's footwear brand inspired by Italian craftsmanship and style. The brand exudes sophistication, luxury, and timeless fashion, targeting men who appreciate refined aesthetics and high-quality shoes. The Italian influence brings a sense of artisanal heritage, premium materials, and classic elegance to the brand identity.
+
+## Target Audience
+- גברים המחפשים נעליים אלגנטיות בסגנון איטלקי
+- גברים המחפשים נעליים אלגנטיות
+- אנשי מקצוע עסקיים
+- גברים עם מודעות לסטייל
+
+## Industry
+Fashion & Footwear
+
+---
+
+# Machine-readable feeds
+
+- Sitemap (XML): https://g-shoes-edfe3b73.zappy5.app/sitemap.xml
+- Robots: https://g-shoes-edfe3b73.zappy5.app/robots.txt
+- Flattened page text (for LLMs): https://g-shoes-edfe3b73.zappy5.app/llms-full.txt
+- Products (JSON): https://g-shoes-edfe3b73.zappy5.app/products.json
+- Products (Google Merchant RSS): https://g-shoes-edfe3b73.zappy5.app/product-feed.xml
