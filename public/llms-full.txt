@@ -2,13 +2,13 @@
 
 An elegant men's footwear brand inspired by Italian craftsmanship and style. The brand exudes sophistication, luxury, and timeless fashion, targeting men who appreciate refined aesthetics and high-quality shoes. The Italian influence brings a sense of artisanal heritage, premium materials, and classic elegance to the brand identity.
 
-Source: https://g-shoes-edfe3b73.zappy5.app
+Source: https://example.com
 
 ---
 
 ## גלה נעלי גבר אלגנטיות בהשראה איטלקית — G shoes
 
-URL: https://g-shoes-edfe3b73.zappy5.app
+URL: https://example.com
 Description: היכנס לעולם של תחכום ויוקרה עם נעלי מעצבים לגבר מבית G shoes. נעלי עור איכותיות בעיצוב איטלקי קלאסי, המשלבות נוחות מושלמת לסטייל נצחי. קנה עכשיו את הלוק המושלם.
 
 גלה נעלי גבר אלגנטיות בהשראה איטלקית — G shoes
@@ -456,7 +456,7 @@ Description: היכנס לעולם של תחכום ויוקרה עם נעלי מ
 
 ## הצצה נדירה לאומנות היד שמאחורי כל זוג — G shoes
 
-URL: https://g-shoes-edfe3b73.zappy5.app/craftsmanship
+URL: https://example.com/craftsmanship
 Description: צלול אל מאחורי הקלעים של G shoes וגלה את מלאכת היד האיטלקית המסורתית. מפגש נדיר בין חומרי גלם מובחרים, טכניקות עתיקות ותשוקה בלתי מתפשרת לאיכות שמורגשת בכל צעד. התאהב בפרטים הקטנים.
 
 הצצה נדירה לאומנות היד שמאחורי כל זוג — G shoes
@@ -841,7 +841,7 @@ Description: צלול אל מאחורי הקלעים של G shoes וגלה את 
 
 ## שדרג את ההופעה: סודות הסטייל הגברי המושלם — G shoes
 
-URL: https://g-shoes-edfe3b73.zappy5.app/style-journal
+URL: https://example.com/style-journal
 Description: יומן הסטייל של G shoes חושף טיפים, השראות ומדריכים מעולם האופנה הגברית. למד כיצד לשלב נעלי יוקרה איטלקיות במלתחה שלך ולבטא את האישיות שלך דרך סטייל מתוחכם וחסר מאמץ. הירשם עכשיו לעדכונים.
 
 שדרג את ההופעה: סודות הסטייל הגברי המושלם — G shoes
@@ -1252,7 +1252,7 @@ Description: יומן הסטייל של G shoes חושף טיפים, השראו�
 
 ## דבר איתנו: ייעוץ סטיילינג אישי מחכה לך — G shoes
 
-URL: https://g-shoes-edfe3b73.zappy5.app/contact
+URL: https://example.com/contact
 Description: צור קשר עם המומחים של G shoes וקבל ייעוץ אישי לבחירת הנעל המושלמת. בין אם זו שאלה על מידה, התאמה או סטייל, הצוות שלנו כאן כדי להבטיח שתמצא את הזוג שילווה אותך בכל דרך. שלח הודעה עוד היום.
 
 דבר איתנו: ייעוץ סטיילינג אישי מחכה לך — G shoes
@@ -1658,7 +1658,7 @@ Description: צור קשר עם המומחים של G shoes וקבל ייעוץ 
 
 ## מוצרים
 
-URL: https://g-shoes-edfe3b73.zappy5.app/products
+URL: https://example.com/products
 Description: המוצרים שלנו - G shoes
 
 מוצרים - G shoes
@@ -1911,7 +1911,7 @@ Description: המוצרים שלנו - G shoes
 
 ## עגלת קניות
 
-URL: https://g-shoes-edfe3b73.zappy5.app/cart
+URL: https://example.com/cart
 Description: עגלת הקניות שלך
 
 עגלת קניות - G shoes
@@ -2140,7 +2140,7 @@ Description: עגלת הקניות שלך
 
 ## תשלום
 
-URL: https://g-shoes-edfe3b73.zappy5.app/checkout
+URL: https://example.com/checkout
 Description: תשלום
 
 תשלום - G shoes
@@ -2555,7 +2555,7 @@ Description: תשלום
 
 ## התחברות
 
-URL: https://g-shoes-edfe3b73.zappy5.app/login
+URL: https://example.com/login
 Description: התחברות לקוחות
 
 התחברות - G shoes
@@ -2791,7 +2791,7 @@ Description: התחברות לקוחות
 
 ## החשבון שלי
 
-URL: https://g-shoes-edfe3b73.zappy5.app/account
+URL: https://example.com/account
 Description: החשבון שלי
 
 החשבון שלי - G shoes
@@ -3182,7 +3182,7 @@ Description: החשבון שלי
 
 ## ההזמנה התקבלה!
 
-URL: https://g-shoes-edfe3b73.zappy5.app/order-success
+URL: https://example.com/order-success
 Description: תודה על ההזמנה
 
 ההזמנה התקבלה! - G shoes
@@ -3435,7 +3435,7 @@ Description: תודה על ההזמנה
 
 ## מדיניות החזרות
 
-URL: https://g-shoes-edfe3b73.zappy5.app/return-policy
+URL: https://example.com/return-policy
 Description: מדיניות החזרת מוצרים - זכויותיכם להחזרה והחלפה בהתאם לחוק
 
 מדיניות החזרות - G shoes
@@ -3717,7 +3717,7 @@ G shoes מחויבת לשביעות רצון לקוחותיה. מדיניות ז
 
 ## פרטי המוצר
 
-URL: https://g-shoes-edfe3b73.zappy5.app/product/:slug
+URL: https://example.com/product/:slug
 Description: פרטי המוצר - G shoes
 
 פרטי המוצר - G shoes
@@ -3948,7 +3948,7 @@ Description: פרטי המוצר - G shoes
 
 ## מוצרים
 
-URL: https://g-shoes-edfe3b73.zappy5.app/category/:slug
+URL: https://example.com/category/:slug
 Description: מוצרים - G shoes
 
 מוצרים - G shoes
@@ -4203,7 +4203,7 @@ Description: מוצרים - G shoes
 
 ## מדיניות פרטיות
 
-URL: https://g-shoes-edfe3b73.zappy5.app/privacy
+URL: https://example.com/privacy
 Description: מדיניות הפרטיות שלנו - כיצד אנו אוספים, משתמשים ומגנים על המידע שלכם
 
 מדיניות פרטיות
@@ -4477,7 +4477,7 @@ G shoes ("החברה", "אנו", "שלנו") מחויבת להגן על פרטי
 
 ## הצהרת נגישות
 
-URL: https://g-shoes-edfe3b73.zappy5.app/accessibility
+URL: https://example.com/accessibility
 Description: הצהרת הנגישות שלנו - מחויבותנו לנגישות דיגיטלית
 
 הצהרת נגישות
@@ -4760,7 +4760,7 @@ G shoes מחויבת להנגיש את השירותים לכלל הציבור. �
 
 ## תנאי שימוש
 
-URL: https://g-shoes-edfe3b73.zappy5.app/terms
+URL: https://example.com/terms
 Description: תנאי השימוש באתר - הזכויות והחובות של המשתמשים
 
 תנאי שימוש
@@ -5062,7 +5062,7 @@ G shoes מספקת Fashion & Footwear דרך האתר. השירותים כפופ
 
 ## תודה שפניתם אלינו
 
-URL: https://g-shoes-edfe3b73.zappy5.app/thank-you
+URL: https://example.com/thank-you
 Description: G shoes - תודה שפניתם אלינו
 
 תודה שפניתם אלינו

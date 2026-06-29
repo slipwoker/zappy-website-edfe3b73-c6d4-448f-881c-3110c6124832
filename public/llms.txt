@@ -7,69 +7,69 @@
 ## Pages
 
 ### בית
-https://g-shoes-edfe3b73.zappy5.app
+https://example.com
 היכנס לעולם של תחכום ויוקרה עם נעלי מעצבים לגבר מבית G shoes. נעלי עור איכותיות בעיצוב איטלקי קלאסי, המשלבות נוחות מושלמת לסטייל נצחי. קנה עכשיו את הלוק המושלם.
 
 ### אומנות
-https://g-shoes-edfe3b73.zappy5.app/craftsmanship
+https://example.com/craftsmanship
 צלול אל מאחורי הקלעים של G shoes וגלה את מלאכת היד האיטלקית המסורתית. מפגש נדיר בין חומרי גלם מובחרים, טכניקות עתיקות ותשוקה בלתי מתפשרת לאיכות שמורגשת בכל צעד. התאהב בפרטים הקטנים.
 
 ### יומן סטייל
-https://g-shoes-edfe3b73.zappy5.app/style-journal
+https://example.com/style-journal
 יומן הסטייל של G shoes חושף טיפים, השראות ומדריכים מעולם האופנה הגברית. למד כיצד לשלב נעלי יוקרה איטלקיות במלתחה שלך ולבטא את האישיות שלך דרך סטייל מתוחכם וחסר מאמץ. הירשם עכשיו לעדכונים.
 
 ### צור קשר
-https://g-shoes-edfe3b73.zappy5.app/contact
+https://example.com/contact
 צור קשר עם המומחים של G shoes וקבל ייעוץ אישי לבחירת הנעל המושלמת. בין אם זו שאלה על מידה, התאמה או סטייל, הצוות שלנו כאן כדי להבטיח שתמצא את הזוג שילווה אותך בכל דרך. שלח הודעה עוד היום.
 
 ### Products
-https://g-shoes-edfe3b73.zappy5.app/products
+https://example.com/products
 המוצרים שלנו - G shoes
 
 ### Cart
-https://g-shoes-edfe3b73.zappy5.app/cart
+https://example.com/cart
 עגלת הקניות שלך
 
 ### Checkout
-https://g-shoes-edfe3b73.zappy5.app/checkout
+https://example.com/checkout
 תשלום
 
 ### Login
-https://g-shoes-edfe3b73.zappy5.app/login
+https://example.com/login
 התחברות לקוחות
 
 ### Account
-https://g-shoes-edfe3b73.zappy5.app/account
+https://example.com/account
 החשבון שלי
 
 ### Order Success
-https://g-shoes-edfe3b73.zappy5.app/order-success
+https://example.com/order-success
 תודה על ההזמנה
 
 ### Product Detail
-https://g-shoes-edfe3b73.zappy5.app/product/:slug
+https://example.com/product/:slug
 פרטי המוצר - G shoes
 
 ### Category
-https://g-shoes-edfe3b73.zappy5.app/category/:slug
+https://example.com/category/:slug
 מוצרים - G shoes
 
 ### תודה שפניתם אלינו
-https://g-shoes-edfe3b73.zappy5.app/thank-you
+https://example.com/thank-you
 G shoes - תודה שפניתם אלינו
 
 ## Legal & Policy
 
 ### Privacy Policy
-https://g-shoes-edfe3b73.zappy5.app/privacy
+https://example.com/privacy
 Information about how user data is collected, stored, and protected.
 
 ### Terms & Conditions
-https://g-shoes-edfe3b73.zappy5.app/terms
+https://example.com/terms
 Legal terms describing service usage, rights, and policies.
 
 ### Accessibility Statement
-https://g-shoes-edfe3b73.zappy5.app/accessibility
+https://example.com/accessibility
 Information about WCAG compliance and accessibility features.
 
 ---
@@ -98,8 +98,8 @@ Fashion & Footwear
 
 # Machine-readable feeds
 
-- Sitemap (XML): https://g-shoes-edfe3b73.zappy5.app/sitemap.xml
-- Robots: https://g-shoes-edfe3b73.zappy5.app/robots.txt
-- Flattened page text (for LLMs): https://g-shoes-edfe3b73.zappy5.app/llms-full.txt
-- Products (JSON): https://g-shoes-edfe3b73.zappy5.app/products.json
-- Products (Google Merchant RSS): https://g-shoes-edfe3b73.zappy5.app/product-feed.xml
+- Sitemap (XML): https://example.com/sitemap.xml
+- Robots: https://example.com/robots.txt
+- Flattened page text (for LLMs): https://example.com/llms-full.txt
+- Products (JSON): https://example.com/products.json
+- Products (Google Merchant RSS): https://example.com/product-feed.xml

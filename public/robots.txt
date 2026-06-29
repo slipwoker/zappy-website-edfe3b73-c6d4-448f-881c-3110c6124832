@@ -50,4 +50,4 @@ Allow: /
 User-agent: MistralAI-User
 Allow: /
 
-Sitemap: https://g-shoes-edfe3b73.zappy5.app/sitemap.xml
+Sitemap: https://example.com/sitemap.xml
